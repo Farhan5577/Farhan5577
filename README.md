@@ -80,11 +80,11 @@ Fresh graduate developer with a strong foundation in **.NET** backend and **Vue.
 <summary><b>🏪 POS Mini — Point of Sale System</b></summary>
 <br/>
 
-Full-stack Point of Sale application with role-based authentication and complete transaction management.
+Full-stack Point of Sale application with role-based authentication, complete transaction management, and responsive UI design.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Vue.js + Tailwind CSS / .NET 8 (C#) / PostgreSQL |
+| **Stack** | Vue.js 3 + Tailwind CSS / .NET 8 (C#) / PostgreSQL |
 | **Architecture** | 3-Layer (Controller → Service → Database) |
 | **Auth** | JWT Bearer Token + BCrypt password hashing |
 | **Features** | Product management, cart system, transaction processing, soft delete |
@@ -93,7 +93,7 @@ Full-stack Point of Sale application with role-based authentication and complete
 Key decisions:
 - `PriceAtTime` field preserves historical pricing accuracy in transaction records
 - Soft delete via `IsActive` maintains data integrity across transaction history
-- Service layer separates business logic from controllers
+- Service layer completely separates business logic from API controllers
 
 </details>
 
@@ -116,12 +116,12 @@ Full-stack social platform with role-based auth and admin dashboard.
 <summary><b>🎮 3D Game — Thesis Project (Unity + Blender)</b></summary>
 <br/>
 
-3D game developed as undergraduate thesis combining game programming with original 3D asset creation.
+3D simulation game developed as undergraduate thesis combining game programming with original low-poly 3D asset creation.
 
 | Attribute | Details |
 |---|---|
 | **Engine** | Unity (C#) |
-| **3D Assets** | Blender — modeling, rigging, animation |
+| **3D Assets** | Blender — modeling, texturing, rigging, animation |
 
 </details>
 
@@ -158,9 +158,9 @@ Full-stack social platform with role-based auth and admin dashboard.
 
 ```yaml
 learning:
-  - Advanced .NET patterns
+  - Advanced .NET patterns (Clean Architecture, Repository Pattern)
   - Vue.js Composition API & Pinia
-  - REST API security best practices
+  - REST API security best practices & Database Transactions
 
 building:
   - POS Mini — Full Stack (.NET + Vue.js + PostgreSQL)
@@ -192,7 +192,6 @@ open_to:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=120&section=footer" width="100%"/>
 
 </div>
-
 <!--
 **Farhan5577/Farhan5577** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
