@@ -88,7 +88,7 @@ Full-stack Point of Sale application with role-based authentication, complete tr
 | **Architecture** | 3-Layer (Controller → Service → Database) |
 | **Auth** | JWT Bearer Token + BCrypt password hashing |
 | **Features** | Product management, cart system, transaction processing, soft delete |
-| **Repository** | [View on GitHub](https://github.com/Farhan5577) |
+| **Repository** | [View on GitHub](https://github.com/Farhan5577/POS_Mini) |
 
 Key decisions:
 - `PriceAtTime` field preserves historical pricing accuracy in transaction records
